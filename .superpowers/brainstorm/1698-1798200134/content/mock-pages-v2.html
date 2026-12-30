@@ -1,0 +1,108 @@
+<style>
+  #frame-content{padding:1.25rem!important;background:#e8edf5}
+  .preview-intro{max-width:1050px;margin:0 auto 1rem;color:#52647c}
+  .preview-intro h2{margin:0;color:#0d1b31;font-size:1.55rem;letter-spacing:-.04em}
+  .preview-intro p{margin:.3rem 0 0;font-size:.9rem}
+  .preview-stack{display:grid;gap:1.1rem;max-width:1050px;margin:0 auto}
+  .mock-page{overflow:hidden;border:1px solid #c7d2e2;border-radius:13px;background:#f7f9fc;color:#13223b;box-shadow:0 14px 34px rgba(19,34,59,.12)}
+  .mock-top{height:42px;display:flex;align-items:center;gap:18px;padding:0 16px;background:#0b1729;color:#b7c4d8;font-size:.72rem}
+  .mock-brand{display:flex;align-items:center;gap:8px;margin-right:auto;color:#f5f8ff;font-weight:800}
+  .mock-symbol{width:20px;height:20px;display:grid;place-items:center;border-radius:6px;background:#315cff;color:white;font-size:.7rem}
+  .mock-topnav{display:flex;gap:16px}
+  .mock-topnav b{color:#54e0d0;font-weight:700}
+  .mock-search{padding:5px 9px;border:1px solid #33435b;border-radius:6px;color:#8797ad}
+  .mock-body{padding:clamp(18px,3.4vw,34px)}
+  .mock-kicker{color:#315cff;font-size:.68rem;font-weight:850;letter-spacing:.11em;text-transform:uppercase}
+  .mock-page h3{margin:.4rem 0 .65rem;color:#10203a;font-size:clamp(1.25rem,2.6vw,2rem);line-height:1.05;letter-spacing:-.05em}
+  .mock-page p{color:#52647c;font-size:.8rem;line-height:1.5}
+  .mock-home-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:24px}
+  .mock-home h3{max-width:13ch;font-size:clamp(1.8rem,4vw,3.1rem)}
+  .mock-actions{display:flex;gap:8px;margin-top:15px}
+  .mock-btn{display:inline-flex;align-items:center;padding:8px 11px;border-radius:7px;background:#315cff;color:#fff;font-size:.72rem;font-weight:750}
+  .mock-btn.outline{border:1px solid #bdc9dc;background:transparent;color:#1b2b45}
+  .map-panel{position:relative;min-height:210px;display:grid;place-items:center;overflow:hidden;border:1px solid #cbd7e7;border-radius:10px;background:linear-gradient(#eaf0fa 1px,transparent 1px),linear-gradient(90deg,#eaf0fa 1px,transparent 1px),#fdfefe;background-size:22px 22px}
+  .map-panel svg{width:100%;max-height:240px}
+  .map-caption{position:absolute;top:10px;left:12px;color:#64748b;font-size:.62rem;font-weight:750}
+  .home-lower{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px;margin-top:18px}
+  .home-lower>div{padding:11px;border-top:2px solid #315cff;background:#eef2f8}
+  .home-lower strong,.home-lower small{display:block}
+  .home-lower strong{font-size:.75rem;color:#10203a}
+  .home-lower small{margin-top:4px;color:#60718a;font-size:.64rem;line-height:1.4}
+  .mock-path-layout{display:grid;grid-template-columns:165px minmax(0,1fr);gap:22px}
+  .path-rail{padding:12px;border-radius:9px;background:#0c192b;color:#b5c3d8}
+  .path-rail strong{display:block;margin-bottom:12px;color:#fff;font-size:.75rem}
+  .path-rail span{display:block;margin:6px 0;padding:7px 8px;border-radius:6px;font-size:.65rem}
+  .path-rail span.active{background:#243e86;color:#fff}
+  .path-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+  .path-progress{white-space:nowrap;color:#52647c;font-size:.66rem}
+  .path-progress b{color:#315cff}
+  .path-summary{margin:0 0 13px}
+  .module-row{display:grid;grid-template-columns:26px minmax(0,1fr) auto;align-items:center;gap:10px;padding:10px 0;border-top:1px solid #d8e0eb}
+  .module-dot{width:23px;height:23px;display:grid;place-items:center;border-radius:7px;background:#e2e9ff;color:#315cff;font-size:.65rem;font-weight:850}
+  .module-row strong{display:block;color:#152640;font-size:.73rem}
+  .module-row small{display:block;margin-top:2px;color:#708099;font-size:.62rem}
+  .module-state{color:#007f88;font-size:.61rem;font-weight:750}
+  .lesson-grid{display:grid;grid-template-columns:145px minmax(0,1fr) 185px;gap:18px}
+  .lesson-nav{padding:11px;border-right:1px solid #d4deeb}
+  .lesson-nav strong{display:block;margin-bottom:10px;color:#1a2b45;font-size:.68rem}
+  .lesson-nav span{display:block;margin:5px 0;padding:6px 7px;border-radius:5px;color:#5d6f88;font-size:.61rem}
+  .lesson-nav span.active{background:#e6ebff;color:#2e50dc;font-weight:750}
+  .lesson-main{max-width:520px}
+  .lesson-main h3{font-size:clamp(1.35rem,2.5vw,2rem)}
+  .lesson-figure{margin:12px 0;padding:12px;border:1px solid #cbd7e7;border-radius:8px;background:#fff}
+  .lesson-figure svg{display:block;width:100%;height:88px}
+  .lesson-figure small{color:#64748b;font-size:.61rem}
+  .lesson-side{padding:11px;border-radius:8px;background:#eaf0f8}
+  .lesson-side strong{display:block;color:#172740;font-size:.68rem}
+  .lesson-side p{margin:.35rem 0 .75rem;font-size:.62rem}
+  .lesson-side .mini-chip{display:inline-block;margin:2px 2px 0 0;padding:4px 6px;border-radius:5px;background:#fff;color:#41536f;font-size:.57rem}
+  .mock-label{padding:8px 13px;border-top:1px solid #d9e1eb;background:#f0f3f8;color:#718099;font-size:.61rem}
+  @media(max-width:680px){
+    #frame-content{padding:.8rem!important}.mock-topnav{display:none}.mock-home-grid,.mock-path-layout,.lesson-grid{grid-template-columns:1fr}
+    .path-rail{display:flex;gap:5px;overflow:auto}.path-rail strong{flex:0 0 auto;margin:5px}.path-rail span{flex:0 0 auto}
+    .lesson-nav{display:flex;gap:5px;overflow:auto;border:0;border-bottom:1px solid #d4deeb}.lesson-nav strong{flex:0 0 auto;margin:6px}
+    .lesson-nav span{flex:0 0 auto}.lesson-side{display:grid;grid-template-columns:1fr 1fr;gap:5px}.lesson-side p{grid-column:1/-1}
+  }
+</style>
+<div class="preview-intro">
+  <h2>Three screens, one new arrangement</h2>
+  <p>Content stays familiar. The structure shifts to an interactive map, a focused path rail, and a reading-first lesson canvas.</p>
+</div>
+<div class="preview-stack">
+  <section class="mock-page">
+    <div class="mock-top"><div class="mock-brand"><span class="mock-symbol">H</span>HumachLearn</div><div class="mock-topnav"><b>Learn</b><span>Explore</span><span>Reference</span><span>Labs</span></div><div class="mock-search">Search concepts</div></div>
+    <div class="mock-body">
+      <div class="mock-home-grid">
+        <div><div class="mock-kicker">A connected way to learn data</div><h3>Understand how data thinks.</h3><p>Programming, analytics, data science, and machine learning—connected as one explorable system.</p><div class="mock-actions"><span class="mock-btn">Choose a path</span><span class="mock-btn outline">Explore the map</span></div></div>
+        <div class="map-panel"><span class="map-caption">CONCEPT MAP · 8 CONNECTED IDEAS</span><svg viewBox="0 0 360 210" role="img" aria-label="Connected concepts">
+          <g fill="none" stroke="#aab9d0" stroke-width="1.5"><path d="M60 105 130 48 204 75 290 40M60 105 124 165 204 130 290 170M130 48 204 130M204 75 290 170M124 165 204 75"/></g>
+          <g fill="#315cff"><circle cx="60" cy="105" r="8"/><circle cx="130" cy="48" r="8"/><circle cx="204" cy="75" r="8"/><circle cx="290" cy="40" r="8"/></g>
+          <g fill="#00a6a7"><circle cx="124" cy="165" r="8"/><circle cx="204" cy="130" r="8"/><circle cx="290" cy="170" r="8"/></g>
+          <circle cx="204" cy="75" r="17" fill="none" stroke="#ff9a78" stroke-width="2" opacity=".8"/>
+          <g fill="#40536e" font-size="9" font-family="system-ui"><text x="32" y="127">Data</text><text x="111" y="31">Python</text><text x="184" y="58">Models</text><text x="266" y="24">Evidence</text><text x="96" y="188">Questions</text><text x="188" y="151">Validation</text><text x="272" y="193">Decisions</text></g>
+        </svg></div>
+      </div>
+      <div class="home-lower"><div><strong>01 / Learn</strong><small>A guided route through the ideas, one step at a time.</small></div><div><strong>02 / Explore</strong><small>See how concepts connect and change together.</small></div><div><strong>03 / Build</strong><small>Test the ideas in labs and real projects.</small></div></div>
+    </div><div class="mock-label">01 · HOMEPAGE — split hero, concept map, compact learning modes</div>
+  </section>
+  <section class="mock-page">
+    <div class="mock-top"><div class="mock-brand"><span class="mock-symbol">H</span>HumachLearn</div><div class="mock-topnav"><span>Home</span><b>Learn</b><span>Explore</span><span>Reference</span></div><div class="mock-search">Search concepts</div></div>
+    <div class="mock-body mock-path-layout">
+      <aside class="path-rail"><strong>DATA ANALYTICS</strong><span>01 · Frame a question</span><span class="active">02 · Understand data</span><span>03 · Prepare data</span><span>04 · Analyze</span><span>05 · Communicate</span></aside>
+      <main><div class="path-head"><div><div class="mock-kicker">Learning path / Module 02</div><h3>Python &amp; pandas essentials</h3></div><div class="path-progress"><b>8 of 13</b><br>modules</div></div><p class="path-summary">Move from values and expressions to a reliable table workflow.</p>
+        <div class="module-row"><span class="module-dot">✓</span><div><strong>Python values, variables, and expressions</strong><small>Core idea · 12 min</small></div><span class="module-state">Complete</span></div>
+        <div class="module-row"><span class="module-dot">2</span><div><strong>DataFrames and Series</strong><small>How a table is represented in pandas</small></div><span class="module-state">Next lesson</span></div>
+        <div class="module-row"><span class="module-dot">3</span><div><strong>Sorting and filtering</strong><small>Choose rows without losing the grain</small></div><span>Open</span></div>
+        <div class="module-row"><span class="module-dot">4</span><div><strong>Creating and renaming columns</strong><small>Make transformations easy to audit</small></div><span>Open</span></div>
+      </main>
+    </div><div class="mock-label">02 · LEARNING PATH — persistent progress rail, one clear lesson sequence</div>
+  </section>
+  <section class="mock-page">
+    <div class="mock-top"><div class="mock-brand"><span class="mock-symbol">H</span>HumachLearn</div><div class="mock-topnav"><span>Home</span><span>Learn</span><b>Explore</b><span>Reference</span></div><div class="mock-search">Search concepts</div></div>
+    <div class="mock-body lesson-grid">
+      <nav class="lesson-nav"><strong>IN THIS LESSON</strong><span class="active">The idea</span><span>Worked example</span><span>Try it</span><span>Knowledge check</span><span>Related concepts</span></nav>
+      <article class="lesson-main"><div class="mock-kicker">Data analytics · Lesson 05</div><h3>The end-to-end analytics workflow</h3><p>An analytics workflow connects a useful question to trustworthy evidence and a decision someone can act on.</p><div class="lesson-figure"><small>QUESTION → DATA → EVIDENCE → DECISION</small><svg viewBox="0 0 400 88" role="img" aria-label="Analytics workflow diagram"><path d="M28 42H370" stroke="#b6c5d9" stroke-width="2"/><g><circle cx="48" cy="42" r="13" fill="#315cff"/><circle cx="146" cy="42" r="13" fill="#0da9b0"/><circle cx="250" cy="42" r="13" fill="#315cff"/><circle cx="350" cy="42" r="13" fill="#ef805d"/></g><g fill="#52647c" font-size="9" text-anchor="middle" font-family="system-ui"><text x="48" y="74">Frame</text><text x="146" y="74">Prepare</text><text x="250" y="74">Validate</text><text x="350" y="74">Decide</text></g></svg></div><p>Start by defining the decision, then inspect the data at the right grain. Analysis is only useful when validation and communication stay attached.</p></article>
+      <aside class="lesson-side"><strong>Keep the chain intact</strong><p>Each step should leave evidence that the next step can check.</p><span class="mini-chip">Question</span><span class="mini-chip">Data grain</span><span class="mini-chip">Validation</span><span class="mini-chip">Decision</span></aside>
+    </div><div class="mock-label">03 · LESSON — focused reading, chapter navigation, a supporting visual stage</div>
+  </section>
+</div>

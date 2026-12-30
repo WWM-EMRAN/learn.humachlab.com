@@ -1,0 +1,338 @@
+[
+  {
+    "name": "studio",
+    "url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1800&q=85",
+    "description": "Collaborative work at a laptop",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "python",
+    "url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1800&q=85",
+    "description": "Laptop and programming workspace",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "analytics",
+    "url": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1800&q=85",
+    "description": "Hands working with printed business charts",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "science",
+    "url": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1800&q=85",
+    "description": "Notebook and hands studying",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "machine-learning",
+    "url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1800&q=85",
+    "description": "Robotics and technology",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "school-python",
+    "url": "https://images.unsplash.com/photo-1542744094-3a31f272c490?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Developer working at dual monitors",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "school-analytics",
+    "url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Laptop showing an analytics dashboard",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "school-science",
+    "url": "https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Handwritten linear equations",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "school-machine-learning",
+    "url": "https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Humanoid robot assistant",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-python-functions",
+    "url": "https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Laptop with code on a wooden desk",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-python-collections",
+    "url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Laptop displaying program code",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-pandas-table-thinking",
+    "url": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Printed forms, calculator and stationery on a desk",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-sql-query-flow",
+    "url": "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Laptop showing code and data analysis",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-excel-model-thinking",
+    "url": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Calculator and paperwork on a desk",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-missing-data",
+    "url": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Empty modern workspace",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-scaling",
+    "url": "https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Graph paper, ruler, pencil and calculator",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-categorical-encoding",
+    "url": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Workshop with sticky notes and laptops",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-eda",
+    "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Dark analytics dashboard with charts",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-correlation-analysis",
+    "url": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Laptop with charts and reports",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-visual-storytelling",
+    "url": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Tablet displaying a metrics dashboard",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-train-validation-test",
+    "url": "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Students working at laptops in a classroom",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-cross-validation",
+    "url": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Team working across laptops at a shared table",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-data-leakage",
+    "url": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Code on a screen",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-linear-regression",
+    "url": "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Laptop showing a rising line chart",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-logistic-regression",
+    "url": "https://images.unsplash.com/photo-1607799279861-4dd421887fb3?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Code on a dark screen",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-decision-tree",
+    "url": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Hand sketching a branching diagram on a whiteboard",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-random-forest",
+    "url": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Sunlit path through a forest",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-boosting",
+    "url": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Colorful code on a monitor",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-knn",
+    "url": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Small group collaborating around a table",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-svm",
+    "url": "https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Hands working together on a laptop",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-kmeans",
+    "url": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Graduates in groups at sunset",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-pca",
+    "url": "https://images.unsplash.com/photo-1550439062-609e1531270e?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Overhead view of a multi-monitor workspace",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-classification-metrics",
+    "url": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Code on a screen",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-regression-metrics",
+    "url": "https://images.unsplash.com/photo-1579532537598-459ecdaf39cc?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Business newspaper with market charts",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-bias-variance",
+    "url": "https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Person thinking at a laptop",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-regularisation",
+    "url": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Clean minimal desk with a laptop",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-hyperparameter-optimisation",
+    "url": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Team working together at desks",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-calibration",
+    "url": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Team taking notes around a table",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-explainability",
+    "url": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Team meeting around a table",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-uncertainty",
+    "url": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Fog rolling over a mountain valley",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-time-series",
+    "url": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Financial chart on a dark screen",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-neural-network",
+    "url": "https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Robot head in a futuristic display",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-attention",
+    "url": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Abstract AI lettering on a digital background",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-gnn",
+    "url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Earth at night with connected city lights",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "exp-deployment-drift",
+    "url": "https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Engineer walking through a server corridor",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "project-humach-retention",
+    "url": "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Business handshake",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "project-humach-energy",
+    "url": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Solar panels in a field",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "project-humach-health",
+    "url": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Doctor holding a smartphone",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "project-humach-finance",
+    "url": "https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Tax forms, calculator and coffee on a desk",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "project-humach-hr",
+    "url": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Two colleagues in discussion at a table",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "project-humach-marketing",
+    "url": "https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Marketing strategy notes and laptop on a desk",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "project-humach-mobility",
+    "url": "https://images.unsplash.com/photo-1506521781263-d8422e82f27a?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Aerial view of cars in a parking lot",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "project-humach-manufacturing",
+    "url": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Engineer working with a robotic arm",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "project-humach-research",
+    "url": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Curved library shelves",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "project-humach-vision",
+    "url": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Camera lenses arranged on a dark surface",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  },
+  {
+    "name": "project-humach-graph",
+    "url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&h=800&q=82",
+    "description": "Network cables in a data centre",
+    "source": "Unsplash photo CDN; replaceable stock photography, not AI-generated"
+  }
+]

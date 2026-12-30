@@ -1,0 +1,64 @@
+<style>
+  #frame-content{padding:16px!important;background:#e7ecf4}
+  .deck{max-width:1120px;margin:auto}.deck h2{margin:0;color:#102039;font-size:1.5rem;letter-spacing:-.04em}.deck>p{margin:.35rem 0 1rem;color:#576983;font-size:.85rem}
+  .screen{overflow:hidden;margin:0 0 16px;border:1px solid #c8d2e1;border-radius:12px;background:#f7f9fc;color:#172640;box-shadow:0 14px 34px #1020391a}
+  .top{height:42px;display:flex;align-items:center;gap:20px;padding:0 15px;background:#0a1729;color:#aebdd1;font-size:.68rem}.brand{display:flex;align-items:center;gap:8px;margin-right:auto;color:#fff;font-weight:800}.brand i{display:grid;place-items:center;width:20px;height:20px;border-radius:6px;background:#365bff;color:white;font-style:normal}
+  .top b{color:#54dfd0}.search{padding:5px 9px;border:1px solid #31415a;border-radius:6px;color:#aebdd1}
+  .app{display:grid;grid-template-columns:178px minmax(0,1fr);min-height:350px}
+  .rail{padding:17px 12px;background:#0d1b30;color:#a8b8ce}.rail .brand{margin:0 0 22px;font-size:.76rem}.rail-label{margin:16px 7px 7px;color:#7187a4;font-size:.56rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+  .rail-item{display:flex;align-items:center;gap:8px;margin:3px 0;padding:8px 9px;border-radius:6px;color:#9eafc7;font-size:.64rem}.rail-item.active{background:#1c3155;color:#fff}.rail-item i{width:6px;height:6px;border-radius:50%;background:#657894}.rail-item.active i{background:#4de0d1;box-shadow:0 0 0 3px #4de0d125}
+  .main{min-width:0;padding:clamp(18px,3vw,30px)}.crumb{margin-bottom:14px;color:#71829a;font-size:.61rem}.crumb b{color:#315cff}
+  .eyebrow{color:#315cff;font-size:.61rem;font-weight:850;letter-spacing:.1em;text-transform:uppercase}.title-row{display:flex;justify-content:space-between;gap:15px;align-items:flex-start}.main h3{margin:5px 0 7px;color:#11223d;font-size:clamp(1.4rem,2.6vw,2.05rem);line-height:1.05;letter-spacing:-.05em}.main p{margin:0;color:#586a83;font-size:.72rem;line-height:1.55}
+  .progress-block{min-width:112px;padding:10px 11px;border:1px solid #d2dbe8;border-radius:7px;background:#fff}.progress-block b{color:#315cff;font-size:.7rem}.progress-block small{display:block;margin-top:3px;color:#708099;font-size:.56rem}.track{height:4px;margin-top:8px;overflow:hidden;border-radius:5px;background:#e4eaf2}.track i{display:block;width:62%;height:100%;background:#315cff}
+  .intro-line{margin:14px 0 12px!important}
+  .lesson-list{border-top:1px solid #d7dfeb}
+  .lesson-row{display:grid;grid-template-columns:27px minmax(0,1fr) auto;align-items:center;gap:10px;padding:10px 8px;border-bottom:1px solid #d7dfeb}
+  .lesson-row.current{margin:4px 0;border:1px solid #c5d3fb;border-radius:7px;background:#edf1ff}
+  .step{display:grid;place-items:center;width:24px;height:24px;border-radius:7px;background:#e5eaf3;color:#51647f;font-size:.62rem;font-weight:800}
+  .lesson-row.done .step{background:#dbf3ef;color:#007f78}.lesson-row.current .step{background:#315cff;color:white}
+  .lesson-row strong{display:block;color:#182944;font-size:.68rem}.lesson-row small{display:block;margin-top:3px;color:#718099;font-size:.58rem}
+  .row-state{color:#6b7d96;font-size:.56rem}.lesson-row.current .row-state{color:#315cff;font-weight:800}
+  .side-note{margin-top:16px;padding:12px 14px;border-left:3px solid #28b8b4;background:#edf2f8}.side-note strong{display:block;color:#1a2b45;font-size:.64rem}.side-note p{margin-top:4px;font-size:.61rem}
+  .lesson-app{grid-template-columns:156px minmax(0,1fr)}.lesson-app .rail{padding:18px 11px}.lesson-app .main{padding:clamp(18px,3.3vw,32px)}
+  .lesson-topline{display:flex;align-items:center;gap:9px;margin-bottom:20px;color:#687a94;font-size:.59rem}.lesson-topline .pill{padding:4px 7px;border:1px solid #d2dbe8;border-radius:5px;background:#fff;color:#465a77}
+  .lesson-layout{display:grid;grid-template-columns:minmax(0,1fr) 205px;gap:24px}
+  .lesson-content{max-width:650px}.lesson-content h3{max-width:15ch;font-size:clamp(1.7rem,3.3vw,2.55rem)}
+  .lesson-content .lede{max-width:58ch;margin:9px 0 15px;font-size:.78rem}
+  .diagram{padding:13px;border:1px solid #d0dae8;border-radius:8px;background:#fff}.diagram-head{display:flex;justify-content:space-between;gap:8px;color:#677992;font-size:.57rem;font-weight:750}.diagram svg{display:block;width:100%;height:120px;margin-top:7px}
+  .body-copy{margin-top:14px!important;color:#3d506d!important;font-size:.7rem!important}
+  .insight{align-self:start;padding:13px;border:1px solid #d4deeb;border-radius:8px;background:#eef3f9}.insight .k{color:#315cff;font-size:.56rem;font-weight:850;letter-spacing:.08em;text-transform:uppercase}.insight strong{display:block;margin:7px 0;color:#172945;font-size:.72rem}.insight p{font-size:.62rem}.chip{display:inline-block;margin:8px 3px 0 0;padding:5px 7px;border:1px solid #d5deea;border-radius:5px;background:#fff;color:#52647c;font-size:.55rem}
+  .lesson-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;padding-top:12px;border-top:1px solid #d5deea;color:#718099;font-size:.58rem}.next{padding:7px 10px;border-radius:6px;background:#315cff;color:#fff;font-size:.61rem;font-weight:750}
+  .caption{padding:7px 12px;border-top:1px solid #d9e1eb;background:#f0f3f8;color:#718099;font-size:.57rem}
+  @media(max-width:650px){#frame-content{padding:9px!important}.top>span:not(.brand):not(.search){display:none}.app{grid-template-columns:1fr}.rail{display:flex;align-items:center;gap:4px;padding:8px;overflow:auto}.rail .brand,.rail-label{display:none}.rail-item{flex:0 0 auto;margin:0;padding:7px}.main{padding:16px}.lesson-layout{grid-template-columns:1fr}.insight{order:2}.lesson-topline{margin-bottom:12px}.progress-block{min-width:88px}.lesson-app .rail{position:static}}
+</style>
+<div class="deck">
+  <h2>Refined layouts: path + lesson</h2>
+  <p>More modern hierarchy and sharper wayfinding; the existing learning content and controls stay the same.</p>
+  <section class="screen">
+    <div class="top"><span class="brand"><i>H</i>HumachLearn</span><span>Home</span><b>Learn</b><span>Explore</span><span>Reference</span><span class="search">⌕ Search</span></div>
+    <div class="app">
+      <aside class="rail"><div class="brand"><i>H</i>Learning paths</div><div class="rail-label">Data analytics</div><div class="rail-item"><i></i>Frame a question</div><div class="rail-item active"><i></i>Understand data</div><div class="rail-item"><i></i>Prepare data</div><div class="rail-item"><i></i>Analyze</div><div class="rail-item"><i></i>Communicate</div><div class="rail-label">Your learning</div><div class="rail-item"><i></i>Saved lessons</div></aside>
+      <main class="main"><div class="crumb">LEARN / DATA ANALYTICS / <b>MODULE 02</b></div><div class="title-row"><div><div class="eyebrow">Python &amp; pandas</div><h3>Understand the shape of your data.</h3><p>Move from values and expressions to a reliable table workflow.</p></div><div class="progress-block"><b>8 / 13</b><small>modules complete</small><div class="track"><i></i></div></div></div>
+        <p class="intro-line">Continue this path</p><div class="lesson-list">
+          <div class="lesson-row done"><span class="step">✓</span><div><strong>Python values, variables, and expressions</strong><small>Core idea · 12 min</small></div><span class="row-state">Complete</span></div>
+          <div class="lesson-row current"><span class="step">02</span><div><strong>DataFrames and Series</strong><small>How pandas represents a table</small></div><span class="row-state">Continue</span></div>
+          <div class="lesson-row"><span class="step">03</span><div><strong>Sorting and filtering</strong><small>Choose rows without losing the grain</small></div><span class="row-state">12 min</span></div>
+          <div class="lesson-row"><span class="step">04</span><div><strong>Creating and renaming columns</strong><small>Make transformations easy to audit</small></div><span class="row-state">14 min</span></div>
+        </div><div class="side-note"><strong>Why this module matters</strong><p>Good analysis starts by knowing what one row represents and which columns carry meaning.</p></div>
+      </main>
+    </div><div class="caption">01 · LEARNING PATH — dark wayfinding rail, progress at a glance, focused “continue” state</div>
+  </section>
+  <section class="screen">
+    <div class="top"><span class="brand"><i>H</i>HumachLearn</span><span>Home</span><span>Learn</span><b>Explore</b><span>Reference</span><span class="search">⌕ Search</span></div>
+    <div class="app lesson-app">
+      <aside class="rail"><div class="brand"><i>H</i>Data analytics</div><div class="rail-label">Lesson 05 of 13</div><div class="rail-item active"><i></i>The idea</div><div class="rail-item"><i></i>Worked example</div><div class="rail-item"><i></i>Try it</div><div class="rail-item"><i></i>Knowledge check</div><div class="rail-label">Next up</div><div class="rail-item"><i></i>Data quality</div></aside>
+      <main class="main"><div class="lesson-topline"><span>DATA ANALYTICS / MODULE 01</span><span>•</span><span>LESSON 05</span><span class="pill">8 min</span></div><div class="lesson-layout"><article class="lesson-content"><div class="eyebrow">The idea</div><h3>The end-to-end analytics workflow</h3><p class="lede">An analytics workflow connects a useful question to trustworthy evidence and a decision someone can act on.</p>
+          <div class="diagram"><div class="diagram-head"><span>FROM QUESTION TO DECISION</span><span>WORKFLOW · 4 STEPS</span></div><svg viewBox="0 0 520 120" role="img" aria-label="Question to decision workflow"><path d="M54 48H465" stroke="#c4d0df" stroke-width="2"/><path d="M54 48H465" stroke="#315cff" stroke-width="2" stroke-dasharray="5 8" opacity=".5"/><g><circle cx="64" cy="48" r="17" fill="#315cff"/><circle cx="193" cy="48" r="17" fill="#0da9b0"/><circle cx="322" cy="48" r="17" fill="#315cff"/><circle cx="451" cy="48" r="17" fill="#ef805d"/></g><g fill="#52647c" font-size="10" text-anchor="middle" font-family="system-ui"><text x="64" y="86">Frame</text><text x="193" y="86">Prepare</text><text x="322" y="86">Validate</text><text x="451" y="86">Decide</text></g><g fill="#fff" font-size="10" text-anchor="middle" font-weight="700" font-family="system-ui"><text x="64" y="52">1</text><text x="193" y="52">2</text><text x="322" y="52">3</text><text x="451" y="52">4</text></g></svg></div>
+          <p class="body-copy">Start by defining the decision. Then inspect the data at the right grain, prepare it carefully, and validate the result before communicating what it means.</p>
+          <div class="lesson-footer"><span>Lesson progress · 1 of 5 sections</span><span class="next">Continue to worked example</span></div></article>
+          <aside class="insight"><div class="k">Key principle</div><strong>Keep the chain intact.</strong><p>Each step should leave evidence the next step can check. That’s what makes the result reproducible.</p><span class="chip">Question</span><span class="chip">Data grain</span><span class="chip">Validation</span></aside>
+        </div>
+      </main>
+    </div><div class="caption">02 · LESSON — persistent section rail, quiet reading column, evidence diagram and a contextual principle panel</div>
+  </section>
+</div>

@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "scripts": {
+    "assets:check": "node scripts/check-assets.mjs",
+    "svg:optimize": "node scripts/optimize-svg.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/recursive": "6.0.0",
+    "svgo": "4.1.0"
+  }
+}

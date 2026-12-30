@@ -1,0 +1,268 @@
+{
+  "note": "Maps each learning path, flagship experience and case study to its own local card photograph.",
+  "cards": {
+    "school-python": {
+      "photo": "photo-1542744094-3a31f272c490",
+      "description": "Developer working at dual monitors"
+    },
+    "school-analytics": {
+      "photo": "photo-1460925895917-afdab827c52f",
+      "description": "Laptop showing an analytics dashboard"
+    },
+    "school-science": {
+      "photo": "photo-1509228468518-180dd4864904",
+      "description": "Handwritten linear equations"
+    },
+    "school-machine-learning": {
+      "photo": "photo-1535378917042-10a22c95931a",
+      "description": "Humanoid robot assistant"
+    },
+    "exp-python-functions": {
+      "photo": "photo-1484417894907-623942c8ee29",
+      "description": "Laptop with code on a wooden desk"
+    },
+    "exp-python-collections": {
+      "photo": "photo-1555066931-4365d14bab8c",
+      "description": "Laptop displaying program code"
+    },
+    "exp-pandas-table-thinking": {
+      "photo": "photo-1554224155-6726b3ff858f",
+      "description": "Printed forms, calculator and stationery on a desk"
+    },
+    "exp-sql-query-flow": {
+      "photo": "photo-1518186285589-2f7649de83e0",
+      "description": "Laptop showing code and data analysis"
+    },
+    "exp-excel-model-thinking": {
+      "photo": "photo-1554224155-8d04cb21cd6c",
+      "description": "Calculator and paperwork on a desk"
+    },
+    "exp-missing-data": {
+      "photo": "photo-1497366216548-37526070297c",
+      "description": "Empty modern workspace"
+    },
+    "exp-scaling": {
+      "photo": "photo-1543286386-713bdd548da4",
+      "description": "Graph paper, ruler, pencil and calculator"
+    },
+    "exp-categorical-encoding": {
+      "photo": "photo-1552664730-d307ca884978",
+      "description": "Workshop with sticky notes and laptops"
+    },
+    "exp-eda": {
+      "photo": "photo-1551288049-bebda4e38f71",
+      "description": "Dark analytics dashboard with charts"
+    },
+    "exp-correlation-analysis": {
+      "photo": "photo-1504868584819-f8e8b4b6d7e3",
+      "description": "Laptop with charts and reports"
+    },
+    "exp-visual-storytelling": {
+      "photo": "photo-1526628953301-3e589a6a8b74",
+      "description": "Tablet displaying a metrics dashboard"
+    },
+    "exp-train-validation-test": {
+      "photo": "photo-1553877522-43269d4ea984",
+      "description": "Students working at laptops in a classroom"
+    },
+    "exp-cross-validation": {
+      "photo": "photo-1519389950473-47ba0277781c",
+      "description": "Team working across laptops at a shared table"
+    },
+    "exp-data-leakage": {
+      "photo": "photo-1555949963-aa79dcee981c",
+      "description": "Code on a screen"
+    },
+    "exp-linear-regression": {
+      "photo": "photo-1591696205602-2f950c417cb9",
+      "description": "Laptop showing a rising line chart"
+    },
+    "exp-logistic-regression": {
+      "photo": "photo-1607799279861-4dd421887fb3",
+      "description": "Code on a dark screen"
+    },
+    "exp-decision-tree": {
+      "photo": "photo-1531403009284-440f080d1e12",
+      "description": "Hand sketching a branching diagram on a whiteboard"
+    },
+    "exp-random-forest": {
+      "photo": "photo-1441974231531-c6227db76b6e",
+      "description": "Sunlit path through a forest"
+    },
+    "exp-boosting": {
+      "photo": "photo-1555949963-ff9fe0c870eb",
+      "description": "Colorful code on a monitor"
+    },
+    "exp-knn": {
+      "photo": "photo-1522202176988-66273c2fd55f",
+      "description": "Small group collaborating around a table"
+    },
+    "exp-svm": {
+      "photo": "photo-1516321497487-e288fb19713f",
+      "description": "Hands working together on a laptop"
+    },
+    "exp-kmeans": {
+      "photo": "photo-1541339907198-e08756dedf3f",
+      "description": "Graduates in groups at sunset"
+    },
+    "exp-pca": {
+      "photo": "photo-1550439062-609e1531270e",
+      "description": "Overhead view of a multi-monitor workspace"
+    },
+    "exp-classification-metrics": {
+      "photo": "photo-1461749280684-dccba630e2f6",
+      "description": "Code on a screen"
+    },
+    "exp-regression-metrics": {
+      "photo": "photo-1579532537598-459ecdaf39cc",
+      "description": "Business newspaper with market charts"
+    },
+    "exp-bias-variance": {
+      "photo": "photo-1513258496099-48168024aec0",
+      "description": "Person thinking at a laptop"
+    },
+    "exp-regularisation": {
+      "photo": "photo-1499951360447-b19be8fe80f5",
+      "description": "Clean minimal desk with a laptop"
+    },
+    "exp-hyperparameter-optimisation": {
+      "photo": "photo-1556761175-b413da4baf72",
+      "description": "Team working together at desks"
+    },
+    "exp-calibration": {
+      "photo": "photo-1517048676732-d65bc937f952",
+      "description": "Team taking notes around a table"
+    },
+    "exp-explainability": {
+      "photo": "photo-1521737604893-d14cc237f11d",
+      "description": "Team meeting around a table"
+    },
+    "exp-uncertainty": {
+      "photo": "photo-1470071459604-3b5ec3a7fe05",
+      "description": "Fog rolling over a mountain valley"
+    },
+    "exp-time-series": {
+      "photo": "photo-1590283603385-17ffb3a7f29f",
+      "description": "Financial chart on a dark screen"
+    },
+    "exp-neural-network": {
+      "photo": "photo-1555255707-c07966088b7b",
+      "description": "Robot head in a futuristic display"
+    },
+    "exp-attention": {
+      "photo": "photo-1677442136019-21780ecad995",
+      "description": "Abstract AI lettering on a digital background"
+    },
+    "exp-gnn": {
+      "photo": "photo-1451187580459-43490279c0fa",
+      "description": "Earth at night with connected city lights"
+    },
+    "exp-deployment-drift": {
+      "photo": "photo-1573164713988-8665fc963095",
+      "description": "Engineer walking through a server corridor"
+    },
+    "project-humach-retention": {
+      "photo": "photo-1521791136064-7986c2920216",
+      "description": "Business handshake"
+    },
+    "project-humach-energy": {
+      "photo": "photo-1509391366360-2e959784a276",
+      "description": "Solar panels in a field"
+    },
+    "project-humach-health": {
+      "photo": "photo-1576091160399-112ba8d25d1d",
+      "description": "Doctor holding a smartphone"
+    },
+    "project-humach-finance": {
+      "photo": "photo-1554224154-26032ffc0d07",
+      "description": "Tax forms, calculator and coffee on a desk"
+    },
+    "project-humach-hr": {
+      "photo": "photo-1551836022-4c4c79ecde51",
+      "description": "Two colleagues in discussion at a table"
+    },
+    "project-humach-marketing": {
+      "photo": "photo-1533750349088-cd871a92f312",
+      "description": "Marketing strategy notes and laptop on a desk"
+    },
+    "project-humach-mobility": {
+      "photo": "photo-1506521781263-d8422e82f27a",
+      "description": "Aerial view of cars in a parking lot"
+    },
+    "project-humach-manufacturing": {
+      "photo": "photo-1581091226825-a6a2a5aee158",
+      "description": "Engineer working with a robotic arm"
+    },
+    "project-humach-research": {
+      "photo": "photo-1524995997946-a1c2e315a42f",
+      "description": "Curved library shelves"
+    },
+    "project-humach-vision": {
+      "photo": "photo-1516035069371-29a1b244cc32",
+      "description": "Camera lenses arranged on a dark surface"
+    },
+    "project-humach-graph": {
+      "photo": "photo-1558494949-ef010cbdcc31",
+      "description": "Network cables in a data centre"
+    }
+  },
+  "experience_images": {
+    "python-execution": "python",
+    "python-functions": "exp-python-functions",
+    "python-collections": "exp-python-collections",
+    "pandas-table-thinking": "exp-pandas-table-thinking",
+    "sql-query-flow": "exp-sql-query-flow",
+    "excel-model-thinking": "exp-excel-model-thinking",
+    "missing-data": "exp-missing-data",
+    "scaling": "exp-scaling",
+    "categorical-encoding": "exp-categorical-encoding",
+    "eda": "exp-eda",
+    "correlation-analysis": "exp-correlation-analysis",
+    "visual-storytelling": "exp-visual-storytelling",
+    "train-validation-test": "exp-train-validation-test",
+    "cross-validation": "exp-cross-validation",
+    "data-leakage": "exp-data-leakage",
+    "linear-regression": "exp-linear-regression",
+    "logistic-regression": "exp-logistic-regression",
+    "decision-tree": "exp-decision-tree",
+    "random-forest": "exp-random-forest",
+    "boosting": "exp-boosting",
+    "knn": "exp-knn",
+    "svm": "exp-svm",
+    "kmeans": "exp-kmeans",
+    "pca": "exp-pca",
+    "classification-metrics": "exp-classification-metrics",
+    "regression-metrics": "exp-regression-metrics",
+    "bias-variance": "exp-bias-variance",
+    "regularisation": "exp-regularisation",
+    "hyperparameter-optimisation": "exp-hyperparameter-optimisation",
+    "calibration": "exp-calibration",
+    "explainability": "exp-explainability",
+    "uncertainty": "exp-uncertainty",
+    "time-series": "exp-time-series",
+    "neural-network": "exp-neural-network",
+    "attention": "exp-attention",
+    "gnn": "exp-gnn",
+    "deployment-drift": "exp-deployment-drift"
+  },
+  "project_images": {
+    "humach-retail": "analytics",
+    "humach-retention": "project-humach-retention",
+    "humach-energy": "project-humach-energy",
+    "humach-health": "project-humach-health",
+    "humach-finance": "project-humach-finance",
+    "humach-hr": "project-humach-hr",
+    "humach-marketing": "project-humach-marketing",
+    "humach-mobility": "project-humach-mobility",
+    "humach-manufacturing": "project-humach-manufacturing",
+    "humach-research": "project-humach-research",
+    "humach-vision": "project-humach-vision",
+    "humach-graph": "project-humach-graph"
+  },
+  "school_images": {
+    "python": "school-python",
+    "analytics": "school-analytics",
+    "science": "school-science",
+    "machine-learning": "school-machine-learning"
+  }
+}
