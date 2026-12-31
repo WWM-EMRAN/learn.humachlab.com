@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Preloader Preview — HumachLearn</title>
+<meta name="robots" content="noindex,nofollow"/>
+<link href="../assets/css/runtime.css" rel="stylesheet"/>
+<link href="../assets/css/humachlearn.css" rel="stylesheet"/>
+<link href="../assets/css/academy.css" rel="stylesheet"/>
+<link href="../assets/css/preloader.css" rel="stylesheet"/>
+<style>
+  .pv-shell{max-width:760px;margin:0 auto;padding:48px 24px;display:grid;gap:20px}
+  .pv-shell h1{font-family:var(--display,"Young Serif",Georgia,serif);font-size:clamp(2rem,4vw,3rem);line-height:1.05;margin:0}
+  .pv-shell p{color:var(--pencil);line-height:1.65;margin:0;max-width:60ch}
+  .pv-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+  .pv-btn{appearance:none;border:1px solid var(--rule);border-radius:999px;background:var(--sheet);color:var(--charcoal);padding:11px 20px;font:inherit;font-weight:600;cursor:pointer}
+  .pv-btn--primary{background:var(--charcoal);color:var(--paper);border-color:var(--charcoal)}
+  .pv-btn:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+  .pv-notes{margin:8px 0 0;padding:18px 22px;border:1px solid var(--rule);border-radius:16px;background:var(--sheet);display:grid;gap:8px;font-size:.92rem;color:var(--muted)}
+  .pv-notes strong{color:var(--charcoal)}
+  .pv-chip{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-text);font-weight:700}
+  .pv-chip::before{content:"";width:22px;height:2px;border-radius:2px;background:var(--orange)}
+  @media (prefers-reduced-motion: reduce){
+    .pv-shell *{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body data-academy-version="1">
+<template id="hl-preloader-template"><div class="hl-preloader" data-hl-preloader aria-hidden="true" role="status" aria-live="polite" aria-label="Loading HumachLearn"><div class="hl-preloader__panel"><svg class="hl-preloader__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect class="hl-preloader__frame" x="1.5" y="1.5" width="61" height="61" rx="14" fill="#f4f1ea" stroke="#17150f" stroke-width="3"/><rect class="hl-preloader__loop hl-preloader__loop--human" pathLength="100" x="11.5" y="12.5" width="15" height="39" rx="7.5" fill="none" stroke="#17150f" stroke-width="5.6"/><rect class="hl-preloader__loop hl-preloader__loop--machine" pathLength="100" x="37.5" y="12.5" width="15" height="39" rx="7.5" fill="none" stroke="#1e3a32" stroke-width="5.6"/><rect class="hl-preloader__link" x="19.5" y="28.2" width="25" height="7.6" rx="3.8" fill="#f0532b" stroke="#f4f1ea" stroke-width="2.4"/></svg><p class="hl-preloader__word">HumachLearn</p><p class="hl-preloader__tagline">Understand how data thinks.</p><div class="hl-preloader__track" aria-hidden="true"><span class="hl-preloader__bar"></span></div></div></div></template>
+<main class="page-shell pv-shell">
+  <span class="pv-chip">Local design preview</span>
+  <h1>Linked H preloader</h1>
+  <p>Every regular page boots a tiny script at the top of the head. If a page is still loading 800&nbsp;ms after navigation starts, the overlay mounts, draws the Linked H mark, sweeps the orange crossbar, and washes in the wordmark and tagline. Once the page finishes loading it stays for at least 400&nbsp;ms, then fades out. A 2.5&nbsp;s cap guarantees it can never trap anyone.</p>
+  <div class="pv-actions">
+    <button type="button" class="pv-btn pv-btn--primary" id="replay">Replay preloader</button>
+    <button type="button" class="pv-btn" id="theme">Switch to dark</button>
+  </div>
+  <div class="pv-notes">
+    <div><strong>Normal pages:</strong> only shows for slow loads; fast loads never mount the overlay.</div>
+    <div><strong>Reduced motion:</strong> if your system asks for reduced motion, the mark stays static and the overlay simply fades.</div>
+    <div><strong>Failure safety:</strong> no JavaScript, no overlay; the page content is always readable. Returning via back/forward cache hides it immediately.</div>
+    <div><strong>This preview</strong> replays the animation for 2.2&nbsp;s so you can view it without throttling the network.</div>
+  </div>
+</main>
+<script>
+(() => {
+  const root = document.documentElement;
+  const template = document.getElementById('hl-preloader-template');
+  const replay = document.getElementById('replay');
+  const themeButton = document.getElementById('theme');
+  let active = null;
+  let timers = [];
+
+  function clearTimers() {
+    timers.forEach(clearTimeout);
+    timers = [];
+  }
+
+  function removeOverlay() {
+    if (!active) return;
+    active.remove();
+    active = null;
+  }
+
+  function play() {
+    clearTimers();
+    removeOverlay();
+    const fragment = template.content.cloneNode(true);
+    active = fragment.querySelector('[data-hl-preloader]');
+    document.body.appendChild(active);
+    void active.offsetWidth;
+    active.removeAttribute('aria-hidden');
+    active.classList.add('is-visible');
+    timers.push(setTimeout(() => {
+      if (!active) return;
+      active.classList.add('is-leaving');
+      timers.push(setTimeout(() => {
+        active && active.classList.remove('is-visible', 'is-leaving');
+        active && active.setAttribute('aria-hidden', 'true');
+        timers.push(setTimeout(removeOverlay, 320));
+      }, 280));
+    }, 2200));
+  }
+
+  function syncTheme() {
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = next;
+    themeButton.textContent = next === 'dark' ? 'Switch to light' : 'Switch to dark';
+  }
+
+  replay.addEventListener('click', play);
+  themeButton.addEventListener('click', syncTheme);
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) { clearTimers(); removeOverlay(); }
+  });
+  setTimeout(play, 250);
+})();
+</script>
+</body>
+</html>

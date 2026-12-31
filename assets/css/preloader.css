@@ -1,0 +1,151 @@
+/* Site-wide Linked H preloader. Visible only while a slow page is still loading. */
+.hl-preloader{
+  position:fixed;
+  inset:0;
+  z-index:10000;
+  display:grid;
+  place-items:center;
+  padding:24px;
+  background:radial-gradient(circle at 50% 44%,rgba(240,83,43,.07),transparent 42%),var(--paper,#f4f1ea);
+  color:var(--charcoal,#17150f);
+  font-family:var(--sans,"Inter",system-ui,-apple-system,"Segoe UI",sans-serif);
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+  transition:opacity .28s ease,visibility 0s linear .28s;
+}
+.hl-preloader.is-visible{
+  opacity:1;
+  visibility:visible;
+  pointer-events:auto;
+  transition:opacity .22s ease,visibility 0s;
+}
+.hl-preloader.is-leaving{
+  opacity:0;
+  transition:opacity .28s ease,visibility 0s linear .28s;
+}
+.hl-preloader__panel{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+}
+.hl-preloader__mark{
+  display:block;
+  width:clamp(72px,10vw,92px);
+  height:auto;
+  margin-bottom:18px;
+  filter:drop-shadow(0 12px 24px rgba(23,21,15,.16));
+}
+.hl-preloader__frame{
+  opacity:0;
+  transform:scale(.92);
+  transform-box:fill-box;
+  transform-origin:center;
+}
+.hl-preloader__loop{
+  stroke-dasharray:100;
+  stroke-dashoffset:100;
+}
+.hl-preloader__link{
+  transform:scaleX(0);
+  transform-box:fill-box;
+  transform-origin:center;
+}
+.hl-preloader__word{
+  margin:0;
+  font-family:var(--display,"Young Serif",Georgia,serif);
+  font-size:clamp(1.45rem,2.2vw,1.8rem);
+  font-weight:400;
+  line-height:1.1;
+  letter-spacing:-.01em;
+  color:var(--charcoal,#17150f);
+  opacity:0;
+}
+.hl-preloader__tagline{
+  margin:9px 0 0;
+  font-size:.78rem;
+  line-height:1.5;
+  letter-spacing:.05em;
+  text-transform:uppercase;
+  color:var(--muted,#5c5a52);
+  opacity:0;
+}
+.hl-preloader__track{
+  width:132px;
+  height:2px;
+  margin-top:22px;
+  border-radius:999px;
+  background:var(--line,rgba(23,21,15,.16));
+  overflow:hidden;
+  opacity:0;
+}
+.hl-preloader__bar{
+  display:block;
+  width:38%;
+  height:100%;
+  border-radius:inherit;
+  background:var(--orange,#f0532b);
+  transform:translateX(-120%);
+}
+.hl-preloader.is-visible .hl-preloader__frame{
+  animation:hl-pre-frame .42s cubic-bezier(.22,1,.36,1) both;
+}
+.hl-preloader.is-visible .hl-preloader__loop{
+  animation:hl-pre-draw .72s cubic-bezier(.65,0,.35,1) both;
+}
+.hl-preloader.is-visible .hl-preloader__loop--machine{
+  animation-delay:.14s;
+}
+.hl-preloader.is-visible .hl-preloader__link{
+  animation:hl-pre-link .34s cubic-bezier(.22,1,.36,1) .52s both;
+}
+.hl-preloader.is-visible .hl-preloader__word{
+  animation:hl-pre-rise .45s cubic-bezier(.22,1,.36,1) .38s both;
+}
+.hl-preloader.is-visible .hl-preloader__tagline{
+  animation:hl-pre-rise .45s cubic-bezier(.22,1,.36,1) .5s both;
+}
+.hl-preloader.is-visible .hl-preloader__track{
+  animation:hl-pre-rise .35s ease .58s both;
+}
+.hl-preloader.is-visible .hl-preloader__bar{
+  animation:hl-pre-slide 1.05s ease-in-out .58s infinite;
+}
+@keyframes hl-pre-frame{
+  from{opacity:0;transform:scale(.92)}
+  to{opacity:1;transform:scale(1)}
+}
+@keyframes hl-pre-draw{
+  from{stroke-dashoffset:100}
+  to{stroke-dashoffset:0}
+}
+@keyframes hl-pre-link{
+  from{opacity:0;transform:scaleX(0)}
+  to{opacity:1;transform:scaleX(1)}
+}
+@keyframes hl-pre-rise{
+  from{opacity:0;transform:translateY(8px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@keyframes hl-pre-slide{
+  0%{transform:translateX(-120%)}
+  100%{transform:translateX(320%)}
+}
+@media (prefers-reduced-motion: reduce){
+  .hl-preloader{transition:opacity .15s ease,visibility 0s linear .15s}
+  .hl-preloader.is-visible{transition:opacity .15s ease,visibility 0s}
+  .hl-preloader.is-leaving{transition:opacity .15s ease,visibility 0s linear .15s}
+  .hl-preloader.is-visible .hl-preloader__frame,
+  .hl-preloader.is-visible .hl-preloader__loop,
+  .hl-preloader.is-visible .hl-preloader__link,
+  .hl-preloader.is-visible .hl-preloader__word,
+  .hl-preloader.is-visible .hl-preloader__tagline,
+  .hl-preloader.is-visible .hl-preloader__track,
+  .hl-preloader.is-visible .hl-preloader__bar{animation:none}
+  .hl-preloader__frame{opacity:1;transform:none}
+  .hl-preloader__loop{stroke-dashoffset:0}
+  .hl-preloader__link{opacity:1;transform:none}
+  .hl-preloader__word,.hl-preloader__tagline,.hl-preloader__track{opacity:1}
+  .hl-preloader__bar{width:100%;transform:none}
+}

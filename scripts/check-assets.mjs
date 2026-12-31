@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 import { optimize } from "svgo";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const stylesheets = ["assets/css/humachlearn.css", "assets/css/academy-fonts.css"];
+const stylesheets = ["assets/css/humachlearn.css", "assets/css/academy-fonts.css", "assets/css/preloader.css"];
 const missing = [];
 let localUrls = 0;
 
